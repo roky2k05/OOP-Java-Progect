@@ -1,0 +1,9 @@
+
+Rasindu,www@gmail.com,admin,1234
+Rasindu,user@gmail.com,user,1234
+Nawod,abc@gmail.com,admin,2345
+Thevidu,user@gmail.com,admin,1234
+Sample,sample@gmail.comadmin1111
+test,test123@gmail.com,user,12345
+rasindu,nawod1@gmail.com,user,1234
+test,test@gmail.com,admin,test

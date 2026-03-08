@@ -1,0 +1,2 @@
+Apple,350000,i17,smart phone,16GBRAM, 256GB Storage
+Samsung,430000,Galaxy S24,Smart phone,8GB Ram, 64 GB Storage
